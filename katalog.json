@@ -1,0 +1,6 @@
+[
+  {"id":"s1","title":"Contoh Web Portofolio","cat":"Web","desc":"Template situs portofolio ringan, siap dipasang.","file":"","size":"2 MB"},
+  {"id":"s2","title":"Contoh Aplikasi Catatan","cat":"Aplikasi","desc":"Aplikasi catatan sederhana untuk Android.","file":"","size":"18 MB"},
+  {"id":"s3","title":"Contoh Poster Musim Hujan","cat":"Poster","desc":"Poster A3 resolusi tinggi, format PNG.","file":"","size":"6 MB"},
+  {"id":"s4","title":"Contoh Novel Bab Pertama","cat":"Novel","desc":"Pembuka cerita dalam format PDF dan EPUB.","file":"","size":"1 MB"}
+]
